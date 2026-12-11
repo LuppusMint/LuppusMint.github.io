@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manuel Guerrero — Data Analyst, Applied Data Scientist &amp; Quantitative Modeling</title>
+  <meta name="description" content="Quantitative research portfolio of Manuel Guerrero: reproducible DuckDB/Parquet analytics, TWFE econometrics, calibrated fraud cost modeling, conformal medical imaging, large-scale recommenders, and NASA FIRMS harmonization.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <a class="brand-name" href="#top">Manuel Guerrero</a>
+        <span class="brand-role">Bogotá, Colombia</span>
+      </div>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#projects">Research &amp; Systems</a></li>
+          <li><a href="#benchmark-index">Metric Ledger</a></li>
+          <li><a href="#experience">Applied Experience</a></li>
+          <li><a href="#credentials">Resume &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Quantitative Data Science &amp; Decision Modeling</h1>
+      <p class="hero-lead">
+        Systems Engineer and Data Analyst designing leakage-free statistical pipelines, panel econometrics,
+        calibrated probability models, and cost-sensitive decision systems on CPU-bounded compute
+        (<span class="mono">Python</span>, <span class="mono">SQL</span>, <span class="mono">DuckDB</span>, <span class="mono">Apache Parquet</span>).
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="assets/Manuel_Guerrero_Resume_EN.pdf" download>Resume PDF (EN)</a>
+        <a class="btn btn-secondary" href="assets/Manuel_Guerrero_CV_ES.pdf" download>Hoja de Vida PDF (ES)</a>
+        <a class="btn btn-ghost" href="https://github.com/LuppusMint" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/manuel-guerrero-data/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button type="button" class="btn btn-ghost" id="copy-email-btn" data-email="guerrero.manuel.dev@gmail.com">
+          Copy Email
+        </button>
+      </div>
+      <p id="copy-status" class="status-note" role="status" aria-live="polite"></p>
+
+      <dl class="key-figures" aria-label="Verified portfolio scale metrics">
+        <div class="figure-item">
+          <dt>Largest Processed Corpus</dt>
+          <dd class="mono">85.0M</dd>
+          <dd class="figure-caption">NASA FIRMS detections (2000–2026) harmonized offline on CPU</dd>
+        </div>
+        <div class="figure-item">
+          <dt>Fraud Decision Gain</dt>
+          <dd class="mono">+26.2%</dd>
+          <dd class="figure-caption">Net EUR savings over fixed threshold (<span class="mono">p = 5.23e-4</span>)</dd>
+        </div>
+        <div class="figure-item">
+          <dt>Clinical Cost Triage</dt>
+          <dd class="mono">-45.3%</dd>
+          <dd class="figure-caption">Bayes minimum-risk triage at <span class="mono">95.76%</span> polyp recall</dd>
+        </div>
+        <div class="figure-item">
+          <dt>Interactive Web Demos</dt>
+          <dd class="mono">3 Live</dd>
+          <dd class="figure-caption">Static zero-cold-start analytics hosted on GitHub Pages</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="projects-heading">Selected Research &amp; Engineering Systems</h2>
+          <p class="section-intro">
+            Five end-to-end quantitative repositories verified with reproducible CPU pipelines, mathematical derivations,
+            and automated test suites, plus a cross-platform mobile persistence application.
+          </p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (6)</button>
+          <button type="button" class="filter-btn" data-filter="econometrics" aria-pressed="false">Econometrics &amp; Climate</button>
+          <button type="button" class="filter-btn" data-filter="risk-clinical" aria-pressed="false">Risk &amp; Clinical ML</button>
+          <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">RecSys &amp; Mobile</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="econometrics">
+          <div class="card-meta">
+            <span class="mono">Macroeconomics · Panel TWFE · Time Series</span>
+            <span class="tag-live">Live Atlas</span>
+          </div>
+          <h3>Global Trade Analysis</h3>
+          <p class="card-summary">
+            World Bank Open Data API v2 (<span class="mono">CC BY 4.0</span>) analytical pipeline spanning
+            <strong>217 sovereign economies</strong> and 79 aggregates (1990–2025; 68,408 rows) with strict dimensional
+            unit contracts preventing invalid cross-unit summation in DuckDB and Parquet.
+          </p>
+          <ul class="metric-bullets">
+            <li><span class="mono">139/162 (85.8%)</span> sovereigns trend-significant (Theil-Sen + Hamed-Rao + BH FDR <span class="mono">q &lt; 0.05</span>).</li>
+            <li>TWFE with Arellano SEs proves tariff-openness attenuation (<span class="mono">&rho; = -0.517 &rarr; &beta; = -0.0634, p = 0.161</span>).</li>
+            <li><span class="mono">405</span> rolling-origin log forecasts/model; <span class="mono">11/11</span> unseen 2025 points in 95% intervals.</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://luppusmint.github.io/global-trade-analysis/" target="_blank" rel="noopener noreferrer">Open Live Atlas</a>
+            <a href="https://github.com/LuppusMint/global-trade-analysis" target="_blank" rel="noopener noreferrer">Source &amp; Math Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="risk-clinical">
+          <div class="card-meta">
+            <span class="mono">Fintech Risk · Calibration · Ensembling</span>
+            <span class="tag-live">Live Simulator</span>
+          </div>
+          <h3>Quantitative Credit Card Fraud Detection</h3>
+          <p class="card-summary">
+            Dual-track financial modeling uniting a strict chronological ULB transaction audit (284,807 &rarr; 283,726 unique)
+            with a 7-model Level-2 rank ensemble on Kaggle Playground Series S6E11 (699,960 train / 299,984 test rows).
+          </p>
+          <ul class="metric-bullets">
+            <li>Dal Pozzolo prior shift + OOF Platt scaling on Optuna LightGBM: <span class="mono">0.80327</span> PR-AUC, <span class="mono">0.00016</span> ECE.</li>
+            <li>Transaction-specific Bayes threshold <span class="mono">&tau;*(A_i)</span> cuts loss by <span class="mono">+26.2% (+EUR 1,175.17)</span> net savings.</li>
+            <li>Kaggle S6E11 climb of <span class="mono">+808</span> Private LB ranks to <span class="mono">0.94601</span> AUC (<span class="mono">101.5%</span> CV-to-LB transfer).</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://luppusmint.github.io/credit-card-fraud-detection/" target="_blank" rel="noopener noreferrer">Open Cost Simulator</a>
+            <a href="https://github.com/LuppusMint/credit-card-fraud-detection" target="_blank" rel="noopener noreferrer">Source &amp; Math Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="risk-clinical">
+          <div class="card-meta">
+            <span class="mono">Medical ML · Conformal Sets · Privacy Audit</span>
+            <span class="tag-note">Ley 1581 Compliant</span>
+          </div>
+          <h3>Endoscopic GI Pathology Classification</h3>
+          <p class="card-summary">
+            Forensic audit of 4,006 clinical endoscopy frames exposing hardware-resolution shortcuts and perceptual
+            fold leakage, rebuilt with FOV cropping, <span class="mono">StratifiedGroupKFold</span> fusion, and clinical triage.
+          </p>
+          <ul class="metric-bullets">
+            <li>Exposed <span class="mono">100%</span> <span class="mono">Polyp Normal</span> locked at <span class="mono">549x510</span> (<span class="mono">V = 0.2141</span>) and <span class="mono">62/74</span> dHash leaked clusters.</li>
+            <li>Multimodal ensemble reaches <span class="mono">0.8463</span> Macro-F1, <span class="mono">0.0272</span> ECE-15, and <span class="mono">0.0457</span> selective AURC.</li>
+            <li>Randomized APS <span class="mono">94.01%</span> coverage (<span class="mono">1.384</span> set size at <span class="mono">&alpha;=0.10</span>); Bayes triage <span class="mono">-45.3%</span> cost.</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://github.com/LuppusMint/endoscopic-image-classification" target="_blank" rel="noopener noreferrer">Source &amp; Forensic Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="systems">
+          <div class="card-meta">
+            <span class="mono">Recommender Systems · Spectral · Causal IPS</span>
+            <span class="tag-live">Live Workbench</span>
+          </div>
+          <h3>Movie Recommendation System</h3>
+          <p class="card-summary">
+            Full-catalog temporal benchmark over MovieLens <span class="mono">ml-latest</span> (<strong>33,832,162 ratings</strong>,
+            330,975 users, 86,537 movies) under strict <span class="mono">&lt;2022 &rarr; 2022–2023</span> evaluation with DuckDB and CSR algebra.
+          </p>
+          <ul class="metric-bullets">
+            <li>Proved random holdouts inflate <span class="mono">EASE_R</span> <span class="mono">NDCG@10</span> by <span class="mono">+159.85%</span> (<span class="mono">0.18240 &rarr; 0.47395</span>).</li>
+            <li>Simplex Hybrid reaches <span class="mono">0.19550 NDCG@10</span> (<span class="mono">p_Holm &le; 1.59e-3</span>); <span class="mono">SpectralPureSVD</span> boosts coverage <span class="mono">2.60x</span>.</li>
+            <li>Zero-retrain cold-start fold-in (3 ratings, 8,096 users) achieves <span class="mono">0.36067 NDCG@10</span> (<span class="mono">87.02%</span> Hit@10).</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://luppusmint.github.io/movie-recommendation-system/" target="_blank" rel="noopener noreferrer">Open Workbench</a>
+            <a href="https://github.com/LuppusMint/movie-recommendation-system" target="_blank" rel="noopener noreferrer">Source &amp; Math Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="econometrics">
+          <div class="card-meta">
+            <span class="mono">Geospatial · Remote Sensing · DuckDB</span>
+            <span class="tag-note">NASA Space Apps 2026</span>
+          </div>
+          <h3>Fire Relay South America</h3>
+          <p class="card-summary">
+            Cross-sensor harmonization of MODIS C6.1 and VIIRS S-NPP / NOAA-20 / NOAA-21 over
+            <strong>85,002,288</strong> detections (75,556,207 clean, 2000–2026) across 14 countries and 243 Admin-1 units.
+          </p>
+          <ul class="metric-bullets">
+            <li>200 km spatial blocks, Hurdle Tweedie + covariate shift, and non-negative hierarchical reconciliation.</li>
+            <li>Cuts sensor-relay step discontinuity <span class="mono">|&Delta;_step|</span> by <span class="mono">92.84%</span> (<span class="mono">2.1892 &rarr; 0.1567</span>) with <span class="mono">&lt;6e-11</span> conservation error.</li>
+            <li>Offline bilingual WSGI + Docker application serving <span class="mono">&lt; 1 ms</span> warm DuckDB cube queries.</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://github.com/LuppusMint/NASA-SpaceApps-2026" target="_blank" rel="noopener noreferrer">Source &amp; Technical Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="systems">
+          <div class="card-meta">
+            <span class="mono">Mobile Engineering · Flutter · SQLite</span>
+            <span class="tag-note">Cross-Platform</span>
+          </div>
+          <h3>Mind-Up Peer Tutoring App</h3>
+          <p class="card-summary">
+            Cross-platform Flutter and Dart application implementing student and tutor workflows over a local
+            6-table relational SQLite schema (<span class="mono">sqflite</span>) with role-based scheduling and session messaging.
+          </p>
+          <ul class="metric-bullets">
+            <li>Modular architecture across models, services, themes, reusable widgets, and 19 application screens.</li>
+            <li>Normalized SQLite persistence with foreign-key cascades and schema migration (<span class="mono">v1 &rarr; v2</span>).</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-primary" href="https://github.com/LuppusMint/mind-up" target="_blank" rel="noopener noreferrer">Source Repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="benchmark-index" class="section" aria-labelledby="ledger-title">
+      <h2 id="ledger-title">Verified Validation &amp; Methodology Ledger</h2>
+      <p class="section-intro">
+        Comparative summary of leakage-prevention design, statistical validation criteria, and primary empirical outcomes across all five data/ML repositories.
+      </p>
+      <div class="table-wrapper" role="region" aria-labelledby="table-caption" tabindex="0">
+        <table class="audit-table">
+          <caption id="table-caption">Empirical methodology and verified validation ledger</caption>
+          <thead>
+            <tr>
+              <th scope="col">Repository</th>
+              <th scope="col">Scale / Domain</th>
+              <th scope="col">Leakage Control &amp; Statistical Method</th>
+              <th scope="col">Verified Primary Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Global Trade Analysis</th>
+              <td>217 economies, 1990–2025</td>
+              <td>Unit contracts, Hamed-Rao MK, TWFE Arellano SEs, log rolling-origin CV</td>
+              <td class="mono">85.8% FDR trends; 11/11 2025 in 95% PI</td>
+            </tr>
+            <tr>
+              <th scope="row">Credit Card Fraud</th>
+              <td>283k ULB + 1.0M S6E11 rows</td>
+              <td>Chronological split, Dal Pozzolo prior shift, Platt calibration, Bayes EUR threshold</td>
+              <td class="mono">+26.2% EUR savings; 0.94601 Private LB</td>
+            </tr>
+            <tr>
+              <th scope="row">Endoscopic GI Audit</th>
+              <td>4,006 clinical GI frames</td>
+              <td>FOV lumen crop, dHash StratifiedGroupKFold, Randomized APS conformal, Bayes triage</td>
+              <td class="mono">0.8463 Macro-F1; -45.3% clinical cost</td>
+            </tr>
+            <tr>
+              <th scope="row">Movie Recommender</th>
+              <td>33.8M MovieLens ratings</td>
+              <td>Strict &lt;2022 temporal cutoff, TimeWeighted EASE_R, IPS debiasing, Pareto rerank</td>
+              <td class="mono">0.19550 NDCG@10; 2.60x tail coverage</td>
+            </tr>
+            <tr>
+              <th scope="row">Fire Relay South America</th>
+              <td>85.0M NASA FIRMS detections</td>
+              <td>200 km spatial folds, 2012–2020 overlap bridge, Hurdle Tweedie, exact reconciliation</td>
+              <td class="mono">-92.84% step jump; R^2 = 0.8512 (SREHI)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="exp-title">
+      <h2 id="exp-title">Applied Research &amp; Background</h2>
+      <div class="two-col">
+        <article class="prose-block">
+          <h3>Freelance Data Analyst — Doctoral Hydrological Research</h3>
+          <p class="meta-line">Remote · 2024 – 2025</p>
+          <p>
+            Audited and reconciled <strong>22 years (2000–2022)</strong> of multi-source precipitation and hydrological
+            water-level records across a high-risk region in Colombia. Harmonized independent monthly and weekly
+            datasets in <span class="mono">Python</span>, <span class="mono">R</span>, and <span class="mono">PostgreSQL</span>,
+            delivering spatial precipitation and water-level maps plus leak-free normalized datasets used directly to
+            train neural network models for doctoral research.
+          </p>
+        </article>
+        <article class="prose-block">
+          <h3>Education, Certification &amp; Languages</h3>
+          <ul class="clean-list">
+            <li><strong>B.S. in Systems Engineering:</strong> Universidad Distrital Francisco José de Caldas, Bogotá, Colombia (2023 – Present).</li>
+            <li><strong>Certification:</strong> Statistical Process (<em>Proceso Estadístico</em>, 40h) — DANE, Nov 2024.</li>
+            <li><strong>Languages:</strong> Spanish (Native) · English (B2 Upper Intermediate) · Mandarin Chinese (HSK 1 Basic).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="credentials" class="section" aria-labelledby="cred-title">
+      <h2 id="cred-title">Resume &amp; Direct Links</h2>
+      <p class="section-intro">
+        ATS-compliant single-page LaTeX resumes (web edition without phone number) and direct profiles for technical recruiters.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="assets/Manuel_Guerrero_Resume_EN.pdf" download>Download Resume (English PDF)</a>
+        <a class="btn btn-secondary" href="assets/Manuel_Guerrero_CV_ES.pdf" download>Descargar Hoja de Vida (Español PDF)</a>
+        <a class="btn btn-ghost" href="https://github.com/LuppusMint" target="_blank" rel="noopener noreferrer">github.com/LuppusMint</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/manuel-guerrero-data/" target="_blank" rel="noopener noreferrer">linkedin.com/in/manuel-guerrero-data</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Manuel Guerrero — Quantitative Data Science &amp; Applied Modeling</span>
+      <span><a href="mailto:guerrero.manuel.dev@gmail.com">guerrero.manuel.dev@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
